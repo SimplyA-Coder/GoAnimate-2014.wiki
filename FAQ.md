@@ -1,6 +1,6 @@
 # GoAnimate 2014 FAQ
 ## Am I able to export my videos?
-Currently, video exporting is not supported, but it is a feature that will likely be added in the future. Just not for now, it requires encoding with FFMpeg.
+Currently, video exporting is not supported, but it is a feature that will likely be added in the future. Sorry if you thought this LVM had video exporting since it had "2014" in the title.
 ## Can I import movies and characters?
 On a fresh run, such as right after downloading it, yes you can, but you can't through inside the app. You can do it by dragging the _SAVED and _ASSETS folders from your original LVM into GoAnimate 2014.
 ## Does GoAnimate 2014 contain all of GoAnimate's assets from 2014 into the LVM?
